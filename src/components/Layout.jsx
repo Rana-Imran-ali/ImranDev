@@ -118,7 +118,7 @@ export default function Layout({ children }) {
           {navLinks.map((item) => (
             <a
               key={item.hash}
-              href={`/#${item.hash}`}
+              href={`${import.meta.env.BASE_URL}#${item.hash}`}
               className={activeHash === item.hash ? 'on' : ''}
               onClick={(e) => {
                 e.preventDefault();
@@ -133,7 +133,7 @@ export default function Layout({ children }) {
           </Link>
           <a
             className="only"
-            href="/#book"
+            href={`${import.meta.env.BASE_URL}#book`}
             onClick={(e) => {
               e.preventDefault();
               goTo('book');
@@ -168,7 +168,7 @@ export default function Layout({ children }) {
         <a
           className="pill small"
           id="bookA"
-          href="/#book"
+          href={`${import.meta.env.BASE_URL}#book`}
           onClick={(e) => {
             e.preventDefault();
             goTo('book');
@@ -231,7 +231,7 @@ export default function Layout({ children }) {
             {navLinks.map((item) => (
               <a
                 key={item.hash}
-                href={`/#${item.hash}`}
+                href={`${import.meta.env.BASE_URL}#${item.hash}`}
                 onClick={(e) => {
                   e.preventDefault();
                   goTo(item.hash);
@@ -248,7 +248,7 @@ export default function Layout({ children }) {
             <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>
             <a href={siteInfo.phoneHref}>{siteInfo.phoneDisplay}</a>
             <a
-              href="/#book"
+              href={`${import.meta.env.BASE_URL}#book`}
               onClick={(e) => {
                 e.preventDefault();
                 goTo('book');

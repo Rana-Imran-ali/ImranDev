@@ -16,8 +16,8 @@ export const siteInfo = {
   github: 'https://github.com/Rana-Imran-ali',
   githubRepos: 'https://github.com/Rana-Imran-ali?tab=repositories',
   linkedin: 'https://www.linkedin.com/in/imran-ali-2a35422b4/',
-  profileImage: '/images/profile.jpg',
-  profileFallbackImage: '/images/img.jpeg',
+  profileImage: `${import.meta.env.BASE_URL}images/profile.jpg`,
+  profileFallbackImage: `${import.meta.env.BASE_URL}images/img.jpeg`,
 };
 
 export const aboutFacts = [
@@ -42,7 +42,7 @@ export const spotlightProject = {
   category: 'Full-Stack',
   description:
     'A modern property discovery and booking app built with Laravel, React, TypeScript, and MySQL. Guests search, filter, and book listings while hosts manage properties from a dedicated dashboard.',
-  image: '/images/projects/stayfinder.jpg',
+  image: `${import.meta.env.BASE_URL}images/projects/stayfinder.jpg`,
   repoUrl: 'https://github.com/Rana-Imran-ali/StayFinder',
   liveUrl: '',
   tech_stack: 'Laravel, React, TypeScript, MySQL',
@@ -67,7 +67,7 @@ export const moreProjects = [
     summary:
       'Manages students, teachers, classes, attendance, and school administration in one unified system.',
     meta: 'Laravel · React · TypeScript · MySQL',
-    image: '/images/projects/school-management.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/school-management.jpg`,
     repoUrl: 'https://github.com/Rana-Imran-ali/School_Managment_System',
     liveUrl: '',
     tech_stack: 'Laravel, React, TypeScript, MySQL',
@@ -84,7 +84,7 @@ export const moreProjects = [
     summary:
       'Decoupled collaboration platform pairing a scalable Laravel REST API backend with a dynamic React client.',
     meta: 'Laravel · REST API · PHP · React',
-    image: '/images/projects/devcollab.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/devcollab.jpg`,
     repoUrl: 'https://github.com/Rana-Imran-ali/DevCollab_Platform',
     liveUrl: '',
     tech_stack: 'Laravel, REST API, PHP, React',
@@ -101,7 +101,7 @@ export const moreProjects = [
     summary:
       'Scalable Laravel storefront with product management, auth, shopping cart, orders, and MySQL integration.',
     meta: 'Laravel · PHP · Blade · MySQL',
-    image: '/images/projects/ecommerce-store.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/ecommerce-store.jpg`,
     repoUrl: 'https://github.com/Rana-Imran-ali/Ecommerece',
     liveUrl: '',
     tech_stack: 'Laravel, PHP, Blade, MySQL',
@@ -118,7 +118,7 @@ export const moreProjects = [
     summary:
       'Production-ready multi-tenant business management system built on the MERN stack.',
     meta: 'MongoDB · Express.js · React · Node.js',
-    image: '/images/projects/businesshub.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/businesshub.jpg`,
     repoUrl: 'https://github.com/Rana-Imran-ali/BusinessHub',
     liveUrl: '',
     tech_stack: 'MongoDB, Express.js, React, Node.js',
@@ -135,7 +135,7 @@ export const moreProjects = [
     summary:
       'Brain MRI tumor classifier using a custom MobileNetV2 model with a Flask upload & prediction interface.',
     meta: 'Python · Flask · MobileNetV2 · Deep Learning',
-    image: '/images/projects/tumor-detection.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/tumor-detection.jpg`,
     repoUrl: 'https://github.com/Rana-Imran-ali/Tumor-Detection',
     liveUrl: '',
     tech_stack: 'Python, Flask, MobileNetV2, ML',

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" href="%BASE_URL%favicon.ico" />
     <meta name="theme-color" content="#8f1111" />
 
     <!-- SEO -->
@@ -26,7 +26,7 @@
       content="Backend-focused full-stack web developer in Lahore. Laravel, PHP, MySQL, REST APIs, and React."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/images/profile.jpg" />
+    <meta property="og:image" content="https://rana-imran-ali.github.io/ImranDev/images/profile.jpg" />
 
     <!-- Fonts matching reference: Montserrat (display) + Poppins (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -35,6 +35,21 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,900&family=Poppins:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <!-- Single Page Apps for GitHub Pages: restore route redirected by 404.html -->
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
   </head>
   <body>
     <div id="root"></div>
